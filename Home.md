@@ -8,7 +8,9 @@ This Wiki is divided into the following sections:
 * Installing the devices
 * Application Reference
 * Manual Installation
-* Device Page Reference
+* Plug/Switch Device Page Reference
+* Plug/Switch Energy Monitor Unique Attributes
+* Bulb Deice Page Reference
 * Known Issues and Automated Error Processing
 
 You can also install using the instructions "Documentation.pdf" at the top level of the page (or the below link):
