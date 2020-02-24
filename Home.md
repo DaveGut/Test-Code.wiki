@@ -8,6 +8,7 @@ This Wiki is divided into the following sections:
 * Installing the devices via the Application
 * Manual Installation
 * Known Issues and Automated Error Processing
+* Application Reference
 * Device Page Reference
 
 You can also install using the instructions "Documentation.pdf" at the top level of the page (or the below link):
