@@ -5,7 +5,7 @@ This project provides code that controls Kasa (TP-Link) bulbs, plugs, and switch
 This Wiki is divided into the following sections:
 * [Upgrading from a previous version](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Upgrading-Previous-Version-of-the-Integration)
 * [Install Application and Driver Files](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Installing-the-Application-and-Driver-Files)
-* Installing the Application
+* [Install the Application into Hubitat](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Installing-the-Kasa-Local-Integration-application-into-Hubitat)
 * Application Reference
 * Manual Installation
 * Plug/Switch Device Page Reference
