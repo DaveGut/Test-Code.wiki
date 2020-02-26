@@ -1,4 +1,4 @@
-## # Installing the Kasa Application
+## Installing the Kasa Application
 
 **Before proceeding**:  Before proceeding, answer the following questions:
 * Are all the Kasa Devices installed and working through the Kasa Application?
