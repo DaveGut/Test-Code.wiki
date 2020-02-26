@@ -21,5 +21,5 @@ Before beginning the file installation, complete the following steps:
     * **LB120, KL120**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkCTBulb(Hubitat).groovy
     * **KB130, LB130, KL130, LB230**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkColorBulb(Hubitat).groovy
 ## Next:
-* **Manual Installation**:  Provides a stand-alone install for each device.  Does not have any automated IP address recovery.  Link: MANUAL INSTALLATION.
+* **Manual Installation**:  Provides a stand-alone install for each device.  Does not have any automated IP address recovery.  Link: [Manual Installation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Device-Manual-Installation)
 * **Integrated Installation**:  Uses the Application in a parent-child relationship.  Proides for an automated IP address recovery.  Link:  [Hubitat Application Installation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Installing-the-Kasa-Local-Integration-application-into-Hubitat)
