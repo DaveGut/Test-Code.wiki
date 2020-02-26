@@ -15,4 +15,4 @@ This Wiki is divided into the following sections:
 * Known Issues and Automated Error Processing
 
 You can also install using the instructions "Documentation.pdf" at the top level of the page (or the below link):
-[Kasa Local Installation  and Notes](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Kasa/Local/Documentation.pdf)
+[Kasa Local Installation and Notes](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Documentation.pdf)
