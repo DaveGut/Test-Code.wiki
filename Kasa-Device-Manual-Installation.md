@@ -16,4 +16,7 @@ For each device (one at a time), you will do a device installation and the set t
 **Preferences Section for Multi-Plug devices**:
 
 ## Next:
-**Kasa Local Device Operations**:  [Kasa Local Device Operation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Device-Opeation)
+**Kasa Device Operations**:
+* [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Plug-and-Switch-Device-Operations)
+* [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Bulb-Device-Operations)
+* [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Energy-Monitor-Plug-Device-Operations)
