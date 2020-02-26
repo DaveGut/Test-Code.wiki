@@ -15,5 +15,5 @@ For each device (one at a time), you will do a device installation and the set t
 
 **Preferences Section for Multi-Plug devices**:
 
-Next:
+## Next:
 **Kasa Local Device Operations**:  [Kasa Local Device Operation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Device-Opeation)
