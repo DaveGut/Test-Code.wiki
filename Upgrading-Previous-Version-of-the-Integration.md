@@ -15,4 +15,7 @@ Upgrade testing has been completed from Version 4.6 of the Application/Drivers t
 * **KB130, LB130, KL130, LB230**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkColorBulb(Hubitat).groovy
 
 ## Next:
-**Device Operation Link**:  [Kasa Local Device Operation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Device-Opeation)
+**Kasa Device Operations**:
+* [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Plug-and-Switch-Device-Operations)
+* [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Bulb-Device-Operations)
+* [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Energy-Monitor-Plug-Device-Operations)
