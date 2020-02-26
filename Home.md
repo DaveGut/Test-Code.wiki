@@ -6,7 +6,7 @@ This Wiki is divided into the following sections:
 * [Upgrading from a previous version](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Upgrading-Previous-Version-of-the-Integration)
 * [Install Application and Driver Files](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Installing-the-Application-and-Driver-Files)
 * [Install the Application into Hubitat](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Installing-the-Kasa-Local-Integration-application-into-Hubitat)
-* Application Reference
+* [Kasa Local Integration Application](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Local-Integration-Application)
 * [Manual Installation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Device-Manual-Installation)
 * Kasa Device Operations
     * [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Plug-and-Switch-Device-Operations)
