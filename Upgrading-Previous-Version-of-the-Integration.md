@@ -13,3 +13,6 @@ Upgrade testing has been completed from Version 4.6 of the Application/Drivers t
 * **KB100, LB100, LB110, KL110, LB200, KL50, KL60**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkWhiteBulb(Hubitat).groovy
 * **LB120, KL120**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkCTBulb(Hubitat).groovy
 * **KB130, LB130, KL130, LB230**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkColorBulb(Hubitat).groovy
+
+## Next:
+Device Operation Link:  [Kasa Local Device Operation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Device-Opeation)
