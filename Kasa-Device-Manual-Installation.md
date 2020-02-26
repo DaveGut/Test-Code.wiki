@@ -11,9 +11,9 @@ For each device (one at a time), you will do a device installation and the set t
 * Select Save Preferences.
 * Open debug logging and test the device (on / off / refresh).
 
-**Manual Installation Preferences**:
+**Kasa Manual Installation Preferences**:
 ![](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/preferencesNonMP.png)
-**Energy Monitor Manual Installation Preferences**:
+**Kasa Multi-Plug Manual Installation Preferences**:
 ![](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/preferencesMP.png)
 ## Next:
 **Kasa Device Operations**:
