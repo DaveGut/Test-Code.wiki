@@ -7,7 +7,7 @@ This Wiki is divided into the following sections:
 * [Install Application and Driver Files](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Installing-the-Application-and-Driver-Files)
 * [Install the Application into Hubitat](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Installing-the-Kasa-Local-Integration-application-into-Hubitat)
 * Application Reference
-* Manual Installation
+* [Manual Installation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Device-Manual-Installation)
 * Plug/Switch Device Page Reference
 * Plug/Switch Energy Monitor Unique Attributes
 * Bulb Deice Page Reference
