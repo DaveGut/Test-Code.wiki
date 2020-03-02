@@ -16,3 +16,8 @@ This Wiki is divided into the following sections:
 
 You can also install using the instructions "Documentation.pdf" at the top level of the page (or the below link):
 [Kasa Local Installation and Notes](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Documentation.pdf)
+## Next:
+**Kasa Device Operations**:
+* [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Plug-and-Switch-Device-Operations)
+* [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Bulb-Device-Operations)
+* [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Energy-Monitor-Plug-Device-Operations)
