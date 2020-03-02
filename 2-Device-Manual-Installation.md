@@ -12,9 +12,9 @@ For each device (one at a time), you will do a device installation and the set t
 * Open debug logging and test the device (on / off / refresh).
 
 **Kasa Manual Installation Preferences**:
-![](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/preferencesNonMP.png)
+![Normal Plug / Switch Preferences Section](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/preferencesNonMP.png)
 **Kasa Multi-Plug Manual Installation Preferences**:
-![](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/preferencesMP.png)
+![Multi-Plug Preferences Section](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/preferencesMP.png)
 ## Next:
 **Kasa Device Operations**:
 * [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5A-Bulb)
