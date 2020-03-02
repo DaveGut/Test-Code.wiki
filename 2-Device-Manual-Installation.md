@@ -17,6 +17,6 @@ For each device (one at a time), you will do a device installation and the set t
 ![](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/preferencesMP.png)
 ## Next:
 **Kasa Device Operations**:
-* [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Plug-and-Switch-Device-Operations)
-* [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Bulb-Device-Operations)
-* [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Energy-Monitor-Plug-Device-Operations)
+* [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5A-Bulb)
+* [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5B-Energy-Monitor-Plug)
+* [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5C-Plug-and-Switch)
