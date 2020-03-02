@@ -15,9 +15,14 @@ This Wiki is divided into the following sections:
 * [Known Issues and Error Processing](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/6-Issues-and-Error-Processing)
 
 ## First time installation
-For first time installation, follow the instructions in:
-* [Install Application and Driver Files](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/1-Install-the-Files)
-* [Install the Kasa Local Application](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3-Install-the-Application)
+Prior to starting determine if you want a manual installation or the integrated installation:
+* **Manual Installation**:  You will manually enter the IP and Plug Number(number of plugs).  Best for installations with only a few devices.  Follow the instructions in:
+    * [Install Application and Driver Files](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/1-Install-the-Files)
+    * [Manual Installation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/2-Device-Manual-Installation)
+
+* **Integrated Installation**:  You will run the application to install.  Best for installations with numerous devices or where users do not want to enter an IP address.  Follow the instructions in:
+    * [Install Application and Driver Files](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/1-Install-the-Files)
+    * [Install the Kasa Local Application](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3-Install-the-Application)
 
 You can also install using the instructions "Documentation.pdf" at the top level of the page (or the below link):
 [Kasa Local Installation and Notes](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Documentation.pdf)
