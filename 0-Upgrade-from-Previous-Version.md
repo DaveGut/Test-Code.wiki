@@ -18,4 +18,4 @@ Upgrade testing has been completed from Version 4.6 of the Application/Drivers t
 **Kasa Device Operations**:
 * [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5A-Bulb)
 * [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5B-Energy-Monitor-Plug)
-* [Plug-Switch]https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5C-Plug-and-Switch)
+* [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5C-Plug-and-Switch)
