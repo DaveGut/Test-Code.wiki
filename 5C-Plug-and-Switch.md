@@ -1,1 +1,1 @@
-xxxx
+![Kasa Plug and Switch Device Page](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/plug-switch.png)
