@@ -14,7 +14,7 @@ This Wiki is divided into the following sections:
     * [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5C-Plug-and-Switch)
 * [Known Issues and Error Processing](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/6-Issues-and-Error-Processing)
 
-##First time installation
+## First time installation
 For first time installation, follow the instructions in:
 * 1 Install the Files
 * 2 Install the Application.
