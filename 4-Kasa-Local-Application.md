@@ -29,7 +29,6 @@ following message:  "Error occured with UDP message: SocketTimeoutException: Rec
 ![](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/DeviceList.png)
 ## Next:
 **Kasa Device Operations**:
-* [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3A%20Kasa-Bulb-Device-Operations)
-* [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3B%20Kasa-Energy-Monitor-Plug-Device-Operations)
-* [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3C%20Kasa-Plug-and-Switch-Device-Operations)
-
+* [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5A-Bulb)
+* [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5B-Energy-Monitor-Plug)
+* [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5C-Plug-and-Switch)
