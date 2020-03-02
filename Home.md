@@ -16,8 +16,8 @@ This Wiki is divided into the following sections:
 
 ## First time installation
 For first time installation, follow the instructions in:
-* 1 Install the Files
-* 2 Install the Application.
+* [Install Application and Driver Files](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/1-Install-the-Files)
+* [Install the Kasa Local Application](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3-Install-the-Application)
 
 You can also install using the instructions "Documentation.pdf" at the top level of the page (or the below link):
 [Kasa Local Installation and Notes](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Documentation.pdf)
