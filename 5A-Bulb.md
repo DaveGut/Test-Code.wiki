@@ -1,1 +1,1 @@
-aa
+![Kasa Color Bulb Device Page](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/Bulb.png)
