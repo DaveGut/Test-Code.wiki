@@ -19,7 +19,7 @@ Before beginning the file installation, complete the following steps:
     * **LB120, KL120**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkCTBulb(Hubitat).groovy
     * **KB130, LB130, KL130, LB230**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkColorBulb(Hubitat).groovy
 
-1. **Application File**:  _This step is not required for a Manual Installation._  Install the application file in accordance with the Hubitat Instructions at: [HE Application Installation](https://docs.hubitat.com/index.php?title=How_to_Install_Custom_Apps) _**completing steps 1 through 5 only**_.  Application file: https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/Application/TP-LinkHubitatApplication.groovy
+1. **Application File**:  _(This step is not required for a Manual Installation.)_  Install the application file in accordance with the Hubitat Instructions at: [HE Application Installation](https://docs.hubitat.com/index.php?title=How_to_Install_Custom_Apps) _**completing steps 1 through 5 only**_.  Application file: https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/Application/TP-LinkHubitatApplication.groovy
 
 ## Next:
 * **Manual Installation**:  Provides a stand-alone install for each device.  Does not have any automated IP address recovery.  Link: [Manual Installation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/2-Device-Manual-Installation)
