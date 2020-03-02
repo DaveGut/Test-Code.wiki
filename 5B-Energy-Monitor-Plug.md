@@ -1,1 +1,1 @@
-aaa
+![Kasa Energy Monitor Plug Device Page](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/EMmulti-plug.png)
