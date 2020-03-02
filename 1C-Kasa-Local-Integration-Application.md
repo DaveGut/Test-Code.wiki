@@ -27,4 +27,9 @@ On the main page, select **List Kasa Devices**.
 It will take a minute or so for the next page to install.  During this time, your log will have a LOT of the 
 following message:  "Error occured with UDP message: SocketTimeoutException: Receive timed out".  THIS IS NORMAL.
 ![](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/DeviceList.png)
+## Next:
+**Kasa Device Operations**:
+* [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3A%20Kasa-Bulb-Device-Operations)
+* [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3B%20Kasa-Energy-Monitor-Plug-Device-Operations)
+* [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3C%20Kasa-Plug-and-Switch-Device-Operations)
 
