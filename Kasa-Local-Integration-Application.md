@@ -3,7 +3,6 @@ This wiki describes the manual and automated operation of the Kasa Local Integra
 * The application main page
 * Device Installation
 * List Devices (and update IPs)
-* Automated Device IP Update
 ### Application Main Page
 The figure below is a view of the application Main Page.  It includes the following controls and functions.
 
@@ -18,8 +17,13 @@ The figure below is a view of the application Main Page.  It includes the follow
 * "**Remove**":  Removes all child devices then removes the application.
 * "**Done**": Exits the application.
 ### Device Installation
-
+1. On the main page, select **Install Kasa Devices**.
+1. It will take a minute or so for the next page to install.  During this time, your log will have a LOT of the following message:  "Error occured with UDP message: SocketTimeoutException: Receive timed out".  THIS IS NORMAL.
+1. The **Add Kasa Devices to Hubitat** page has a drop down (see below).  Select the drop down and select the devices you want to install.  Then press **Done**.
+1. Open each installed devices' page and set any preferences.
+![](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/DevicesToInstall.png)
 ### List Devices
-
-### Automated Device IP Update
-
+On the main page, select **List Kasa Devices**.
+It will take a minute or so for the next page to install.  During this time, your log will have a LOT of the 
+following message:  "Error occured with UDP message: SocketTimeoutException: Receive timed out".  THIS IS NORMAL.
+![](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Images/DeviceList.png)
