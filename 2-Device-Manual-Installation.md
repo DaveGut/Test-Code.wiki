@@ -1,6 +1,6 @@
 **Before proceeding**:  Before proceeding, answer the following questions:
 * Are all the Kasa Devices installed and working through the Kasa Application?
-* Have static IP address been created in your router for all the Kasa Devices?
+* Has static IP addresses been created in your router for all the Kasa Devices?
 * Are the Kasa IP address on the same segment as your Hubitat Hub (I.e., 192.168.50)?
 
 **Manual Installation steps**:
