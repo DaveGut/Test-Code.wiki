@@ -16,6 +16,6 @@ Upgrade testing has been completed from Version 4.6 of the Application/Drivers t
 
 ## Next:
 **Kasa Device Operations**:
-* [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Plug-and-Switch-Device-Operations)
-* [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Bulb-Device-Operations)
-* [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/Kasa-Energy-Monitor-Plug-Device-Operations)
+* [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3A%20Kasa-Bulb-Device-Operations)
+* [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3B%20Kasa-Energy-Monitor-Plug-Device-Operations)
+* [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3C%20Kasa-Plug-and-Switch-Device-Operations)
