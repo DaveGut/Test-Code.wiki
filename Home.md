@@ -3,16 +3,16 @@
 This project provides code that controls Kasa (TP-Link) bulbs, plugs, and switches via Hubitat Environment.  This Local integration runs locally (without connection to the Kasa Cloud).
 
 This Wiki is divided into the following sections:
-* [Upgrading from a previous version](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/0-Upgrade-from-Previous-Version/_edit)
-* [Install Application and Driver Files](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/1A%20Installing-the-Application-and-Driver-Files)
-* [Install the Application into Hubitat](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/1B%20Installing-the-Kasa-Local-Integration-application-into-Hubitat)
-* [Kasa Local Integration Application](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/1C%20Kasa-Local-Integration-Application)
-* [Manual Installation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/2%20Kasa-Device-Manual-Installation)
+* [Upgrade from the previous version](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/0-Upgrade-from-Previous-Version)
+* [Install Application and Driver Files](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/1-Install-the-Files)
+* [Manual Installation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/2-Device-Manual-Installation)
+* [Install the Kasa Local Application](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3-Install-the-Application)
+* [Kasa Local Application](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/4-Kasa-Local-Application)
 * Kasa Device Operations
-    * [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3B%20Kasa-Bulb-Device-Operations)
-    * [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3C%20Kasa-Energy-Monitor-Plug-Device-Operations)
-    * [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/3A%20Kasa-Plug-and-Switch-Device-Operations)
-* [Known Issues and Automated Error Processing](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/4%20Known-Issues-and-Automated-Error-Processing)
+    * [Bulbs](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5A-Bulb)
+    * [Energy Monitor Plug](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5B-Energy-Monitor-Plug)
+    * [Plug-Switch](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/5C-Plug-and-Switch)
+* [Known Issues and Error Processing](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/6-Issues-and-Error-Processing)
 
 You can also install using the instructions "Documentation.pdf" at the top level of the page (or the below link):
 [Kasa Local Installation and Notes](https://github.com/DaveGut/Hubitat-TP-Link-Integration/blob/master/Documentation.pdf)
