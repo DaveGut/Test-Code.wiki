@@ -9,7 +9,7 @@ Below is the page for the Color Bulbs.  The Color Temperature and Monochromatic 
 ### Current States Notes:
 * **Color bulbs only**: hue, saturation, color
 * **Color and colorTemp bulbs only**: circadianState, colorTemperature, colorName, colorMode
-* **circadianState**: (color and colorTemp bulbs) Circadian means that the bulb's internal circadian function
+* **circadianState**: (color and colorTemp bulbs) circadian means that the bulb's internal circadian function is active
 * **colorName**: based on the Hubitat definitions for color and color temperature names.
 * **hue, saturation**: value of zero in both means color bulb is in color temperature mode.
 
