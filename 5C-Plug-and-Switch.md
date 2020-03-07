@@ -8,4 +8,3 @@ Below is the page for the simple plug and switch without Energy Monitor function
 ### Preferences Notes
 * **Device IP**:  This tile appears only when device is installed manually.
 * **Enable debug Logging**: Enables debug-level logging for 30 minutes.
-## Alternative to Fast Polling:
