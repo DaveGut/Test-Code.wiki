@@ -6,5 +6,5 @@ Below is the page for the simple plug and switch without Energy Monitor function
   * **Intended use**:  For use in Rule machine.  It is recommended to turn off when not in use.
   * **Note**: Fast polling has high impact on Server operations and may be the cause of perceived server slowdowns.  Investigate this by disabling fast polling and re-evalutating the hub.
 ### Preferences Notes
-* **Device IP**:  This tile appears only when device is installed manually.
+* **Device IP**:  This tile appears only when device is installed manually.  For Multi-plugs, the added tile "For multiPlug, the number of the plug", also only appears on manual installation.
 * **Enable debug Logging**: Enables debug-level logging for 30 minutes.
