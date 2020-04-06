@@ -16,6 +16,8 @@ This Wiki is divided into the following sections:
 
 ## First time installation
 Prior to starting determine if you want a manual installation or the integrated installation:
+* **Kasa Application Installation**: You must first install the Kasa Device using the Kasa App (from TP-Link).  This enters the device into your network.
+
 * **Manual Installation**:  You will manually enter the IP and Plug Number(number of plugs).  Best for installations with only a few devices.  Follow the instructions in:
     * [Install Application and Driver Files](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/1-Install-the-Files)
     * [Manual Installation](https://github.com/DaveGut/Hubitat-TP-Link-Integration/wiki/2-Device-Manual-Installation)
