@@ -10,14 +10,14 @@ Before beginning the file installation, complete the following steps:
 ### Installing the files
 1. **Device Drivers**:  Install the device drivers (inks below) for your devices in accordance with the Hubitat Instructions at: [HE Driver Installation](https://docs.hubitat.com/index.php?title=How_to_Install_Custom_Drivers).  The driver file links are contained below:
 
-    * **HS100, HS103, HS105, HS200, HS210, KP100**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkPlug-Switch(Hubitat).groovy
-    * **HS110**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkEM-Plug(Hubitat).groovy
-    * **KP200, HS107, KP303, KP400**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkMulti-Plug(Hubitat).groovy
-    * **HS300**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkEM-Multi-Plug(Hubitat).groovy						
-    * **HS220**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkDimmingSwitch(Hubitat).groovy
-    * **KB100, LB100, LB110, KL110, LB200, KL50, KL60**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkWhiteBulb(Hubitat).groovy
-    * **LB120, KL120**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkCTBulb(Hubitat).groovy
-    * **KB130, LB130, KL130, LB230**:  https://raw.githubusercontent.com/DaveGut/Hubitat-TP-Link-Integration/master/DeviceDrivers/TP-LinkColorBulb(Hubitat).groovy
+    * **HS100, HS103, HS105, HS200, HS210, KP100**:  https://raw.githubusercontent.com/DaveGut/HubitatActive/master/KasaDevices/DeviceDrivers/Plug-Switch.groovy
+    * **HS110**:  https://raw.githubusercontent.com/DaveGut/HubitatActive/master/KasaDevices/DeviceDrivers/EM-Plug.groovy
+    * **KP200, HS107, KP303, KP400**:  https://raw.githubusercontent.com/DaveGut/HubitatActive/master/KasaDevices/DeviceDrivers/Multi-Plug.groovy
+    * **HS300**:  https://raw.githubusercontent.com/DaveGut/HubitatActive/master/KasaDevices/DeviceDrivers/EM-Multi-Plug.groovy
+    * **HS220**:  https://raw.githubusercontent.com/DaveGut/HubitatActive/master/KasaDevices/DeviceDrivers/DimmingSwitch.groovy
+    * **KB100, LB100, LB110, KL110, LB200, KL50, KL60**:  https://raw.githubusercontent.com/DaveGut/HubitatActive/master/KasaDevices/DeviceDrivers/WhiteBulb.groovy
+    * **LB120, KL120**:  https://raw.githubusercontent.com/DaveGut/HubitatActive/master/KasaDevices/DeviceDrivers/CTBulb.groovy
+    * **KB130, LB130, KL130, LB230**:  https://raw.githubusercontent.com/DaveGut/HubitatActive/master/KasaDevices/DeviceDrivers/ColorBulb.groovy
 
 1. **Application File**:  _(This step is not required for a Manual Installation.)_  Install the application file in accordance with the Hubitat Instructions at: [HE Application Installation](https://docs.hubitat.com/index.php?title=How_to_Install_Custom_Apps) _**completing steps 1 through 5 only**_.  Application file: https://raw.githubusercontent.com/DaveGut/HubitatActive/master/KasaDevices/Application/KasaIntegrationApp.groovy
 
